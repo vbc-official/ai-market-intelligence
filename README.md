@@ -1,12 +1,13 @@
 # AI Market Intelligence
 
-> **Tổng hợp diễn biến thị trường theo ngành.** - Dành cho **Nhà quản lý, nhà đầu tư** | Phân nhóm: **Có thể thu phí** | Danh mục: `New Skills, Marketing, Data & Analytics`
+> **EN:** Synthesize industry and macro market developments | **VI:** Tổng hợp diễn biến thị trường theo ngành
+> **Target Users / Đối tượng:** Managers, Investors / Nhà quản lý, nhà đầu tư | **Group:** Có thể thu phí | **Categories:** `New Skills, Marketing, Data & Analytics`
 
-Tổng hợp diễn biến thị trường theo ngành.
+Synthesize industry and macro market developments. Tổng hợp diễn biến thị trường theo ngành.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Khi cần bản tin tổng hợp diễn biến thị trường định kỳ (tuần/tháng/quý) cho một ngành cụ thể tại Việt Nam hoặc khu vực SEA.
 - Khi cần đánh giá tác động của chính sách pháp lý mới, biến động vĩ mô hoặc dịch chuyển hành vi người tiêu dùng lên mô hình kinh doanh.
@@ -14,7 +15,7 @@ Tổng hợp diễn biến thị trường theo ngành.
 - Khi cần ước lượng và phân rã động lực tăng trưởng TAM/SAM/SOM từ dữ liệu thứ cấp có trích dẫn nguồn.
 - Khi cần lập danh mục chỉ báo cảnh báo sớm (Watchlist) để theo dõi rủi ro ngành trong 6-12 tháng tới.
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. Quét tín hiệu vĩ mô & Ngành (Macro & Sector Signals)
 2. Phân tích PESTEL (Bối cảnh Việt Nam / SEA)
@@ -22,30 +23,30 @@ Tổng hợp diễn biến thị trường theo ngành.
 4. Đánh giá động lực tăng trưởng TAM / SAM
 5. Xếp hạng độ tin cậy & Tổng hợp khuyến nghị điều hành
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-market-intelligence/SKILL.md](./skills/ai-market-intelligence/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-market-intelligence/references/templates.md](./skills/ai-market-intelligence/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-market-intelligence/SKILL.md](./skills/ai-market-intelligence/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-market-intelligence/references/templates.md](./skills/ai-market-intelligence/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-market-intelligence.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-market-intelligence/` vào:
+### Antigravity (Plugin)
+Copy `ai-market-intelligence/` into your plugins directory / Chép thư mục `ai-market-intelligence/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-market-intelligence\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-market-intelligence/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-market-intelligence/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-market-intelligence/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

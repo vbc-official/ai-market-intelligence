@@ -14,6 +14,8 @@ metadata:
 
 # AI Market Intelligence - Tổng hợp diễn biến thị trường theo ngành
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill cung cấp quy trình tình báo thị trường (Market Intelligence) có cấu trúc cho nhà quản lý và nhà đầu tư, tập trung vào bối cảnh Việt Nam và Đông Nam Á (SEA), kết hợp khung phân tích vĩ mô (PESTEL), cấu trúc ngành (Porter's Five Forces), quy mô thị trường (TAM/SAM) và đánh giá độ tin cậy nguồn tin.
 
 ## Khi nào kích hoạt (When to Use)

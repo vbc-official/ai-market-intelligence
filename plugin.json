@@ -1,6 +1,6 @@
 {
   "name": "ai-market-intelligence",
-  "displayName": "AI Market Intelligence - Tổng hợp diễn biến thị trường theo ngành",
+  "displayName": "AI Market Intelligence - Synthesize industry and macro market developments | Tổng hợp diễn biến thị trường theo ngành",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-market-intelligence",
   "homepage": "https://github.com/vbc-official/ai-market-intelligence",
-  "description": "Tổng hợp diễn biến thị trường theo ngành. Dành cho Nhà quản lý, nhà đầu tư.",
+  "description": "Synthesize industry and macro market developments. Tổng hợp diễn biến thị trường theo ngành. Target: Managers, Investors / Nhà quản lý, nhà đầu tư.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi cần bản tin tổng hợp diễn biến thị trường định kỳ (tuần/tháng/quý) cho một ngành cụ thể tại Việt Nam hoặc khu vực SEA",
