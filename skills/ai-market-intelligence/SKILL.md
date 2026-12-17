@@ -12,7 +12,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Market Intelligence — Tổng hợp diễn biến thị trường theo ngành
+# AI Market Intelligence - Tổng hợp diễn biến thị trường theo ngành
 
 Skill cung cấp quy trình tình báo thị trường (Market Intelligence) có cấu trúc cho nhà quản lý và nhà đầu tư, tập trung vào bối cảnh Việt Nam và Đông Nam Á (SEA), kết hợp khung phân tích vĩ mô (PESTEL), cấu trúc ngành (Porter's Five Forces), quy mô thị trường (TAM/SAM) và đánh giá độ tin cậy nguồn tin.
 
@@ -22,7 +22,7 @@ Skill cung cấp quy trình tình báo thị trường (Market Intelligence) có
 - Khi cần đánh giá tác động của chính sách pháp lý mới, biến động vĩ mô hoặc dịch chuyển hành vi người tiêu dùng lên mô hình kinh doanh.
 - Khi cần phân tích cấu trúc hấp dẫn của ngành bằng PESTEL và Porter's Five Forces trước khi ra quyết định đầu tư hoặc mở rộng thị trường.
 - Khi cần ước lượng và phân rã động lực tăng trưởng TAM/SAM/SOM từ dữ liệu thứ cấp có trích dẫn nguồn.
-- Khi cần lập danh mục chỉ báo cảnh báo sớm (Watchlist) để theo dõi rủi ro ngành trong 6–12 tháng tới.
+- Khi cần lập danh mục chỉ báo cảnh báo sớm (Watchlist) để theo dõi rủi ro ngành trong 6-12 tháng tới.
 
 ## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
 
@@ -32,7 +32,7 @@ Nếu người dùng chỉ nêu tên ngành hoặc câu hỏi mở, áp dụng c
 |---|---|---|
 | **Ngành & Phân khúc** | Tên ngành, mã ngành hoặc chuỗi giá trị quan tâm | Phân tích theo chuỗi giá trị cốt lõi (Cung ứng -> Phân phối -> Tiêu dùng cuối) |
 | **Phạm vi địa lý** | Việt Nam, SEA hoặc tỉnh/thành phố trọng điểm | Việt Nam (trọng tâm TP.HCM & Hà Nội) + đối chiếu xu hướng ASEAN-6 |
-| **Khung thời gian** | Kỳ theo dõi (quý hiện tại, 12 tháng tới, 3–5 năm) | Tín hiệu 3–6 tháng gần nhất & triển vọng 12–24 tháng |
+| **Khung thời gian** | Kỳ theo dõi (quý hiện tại, 12 tháng tới, 3-5 năm) | Tín hiệu 3-6 tháng gần nhất & triển vọng 12-24 tháng |
 | **Góc nhìn ra quyết định** | Điều hành doanh nghiệp (CEO/CMO) hoặc Đầu tư (VC/PE) | Cân bằng giữa rủi ro biên lợi nhuận, tốc độ tăng trưởng và rào cản gia nhập |
 
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
@@ -52,7 +52,7 @@ Nếu người dùng chỉ nêu tên ngành hoặc câu hỏi mở, áp dụng c
 - **E (Environmental/ESG)**: Cam kết Net Zero, yêu cầu truy xuất nguồn gốc và bao bì bền vững.
 
 ### Bước 3: Đánh giá cấu trúc ngành theo Porter's Five Forces
-Chấm điểm áp lực (1–5) và giải thích nguyên nhân cho 5 lực lượng:
+Chấm điểm áp lực (1-5) và giải thích nguyên nhân cho 5 lực lượng:
 1. Nguy cơ từ đối thủ mới gia nhập (rào cản vốn, giấy phép con, hiệu ứng mạng, độ phủ phân phối).
 2. Quyền lực thương lượng của nhà cung cấp (mức độ phụ thuộc nguyên liệu nhập khẩu, số lượng nhà cung cấp thay thế).
 3. Quyền lực thương lượng của khách hàng/kênh phân phối (chi phí chuyển đổi, độ tập trung của sàn TMĐT/chuỗi bán lẻ hiện đại).
@@ -61,7 +61,7 @@ Chấm điểm áp lực (1–5) và giải thích nguyên nhân cho 5 lực lư
 
 ### Bước 4: Đánh giá động lực tăng trưởng TAM / SAM
 1. Trình bày quy mô thị trường hiện tại (TAM/SAM) theo phương pháp Top-down hoặc Bottom-up, ghi rõ năm gốc, đơn vị tiền tệ và nguồn tham chiếu.
-2. Phân tách các động lực tăng trưởng chính (Growth Drivers) và lực cản (Headwinds) trong 12–24 tháng tới.
+2. Phân tách các động lực tăng trưởng chính (Growth Drivers) và lực cản (Headwinds) trong 12-24 tháng tới.
 3. Mô phỏng 3 kịch bản tăng trưởng (Cơ sở / Tích cực / Thận trọng) dựa trên các biến số vĩ mô nhạy cảm nhất (lãi suất, sức mua, tốc độ số hóa).
 
 ### Bước 5: Xếp hạng độ tin cậy & Tổng hợp khuyến nghị điều hành
@@ -73,7 +73,7 @@ Gán nhãn độ tin cậy cho từng nhận định quan trọng:
 
 ## Cấu trúc đầu ra (Output Deliverable Blueprint)
 
-1. **Executive Brief (Tóm tắt điều hành)**: 3–5 thông điệp cốt lõi (So What?) kèm mức độ tin cậy và tác động chiến lược.
+1. **Executive Brief (Tóm tắt điều hành)**: 3-5 thông điệp cốt lõi (So What?) kèm mức độ tin cậy và tác động chiến lược.
 2. **Bảng theo dõi tín hiệu Vĩ mô & Pháp lý**: Các biến số mới nhất ảnh hưởng trực tiếp đến ngành.
 3. **Ma trận PESTEL & Porter's Five Forces**: Đánh giá có chấm điểm và luận giải súc tích.
 4. **Động lực TAM/SAM & Dịch chuyển hành vi tiêu dùng**: Cơ hội tăng trưởng và phân khúc đang mở rộng.
@@ -98,4 +98,4 @@ Gán nhãn độ tin cậy cho từng nhận định quan trọng:
 - Ghi rõ ngày truy cập hoặc kỳ phát hành của từng tài liệu tham khảo để nhà quản lý đánh giá tính thời sự của dữ liệu.
 - Đánh dấu `[Cần kiểm chứng]` đối với các tín hiệu thu thập từ mạng xã hội hoặc hội thảo ngành chưa có số liệu đối chứng độc lập.
 - Lưu trữ bảng tổng hợp nguồn tin kèm đường dẫn hoặc mã báo cáo để đội ngũ phân tích có thể tái kiểm tra khi cập nhật định kỳ.
-- Tránh suy diễn nguyên nhân – kết quả đơn tuyến nếu thị trường đang chịu tác động đồng thời từ nhiều biến số vĩ mô.
+- Tránh suy diễn nguyên nhân - kết quả đơn tuyến nếu thị trường đang chịu tác động đồng thời từ nhiều biến số vĩ mô.
