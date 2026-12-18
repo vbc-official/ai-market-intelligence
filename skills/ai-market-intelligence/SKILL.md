@@ -1,7 +1,7 @@
 ---
 name: ai-market-intelligence
 description: >-
-  Use when applying AI Market Intelligence: Tổng hợp diễn biến thị trường theo ngành: phân tích PESTEL & Porter's Five Forces, theo dõi tín hiệu vĩ mô và ngành, đánh giá động lực tăng trưởng TAM/SAM, phân tích thay đổi pháp lý và hành vi tiêu dùng tại Việt Nam/Đông Nam Á kèm mức độ tin cậy và trích dẫn nguồn.
+  Use when you need to synthesize industry and macro market developments | Kích hoạt khi cần tổng hợp diễn biến thị trường theo ngành.
 ---
 
 # AI Market Intelligence - Tổng hợp diễn biến thị trường theo ngành

@@ -56,6 +56,14 @@ Copy `skills/ai-market-intelligence/` into `~/.gemini/config/skills/`, `~/.claud
 - *"Khi cần đánh giá tác động của chính sách pháp lý mới, biến động vĩ mô hoặc dịch chuyển hành vi người tiêu dùng lên mô hình kinh doanh"*
 - *"Khi cần phân tích cấu trúc hấp dẫn của ngành bằng PESTEL và Porter's Five Forces trước khi ra quyết định đầu tư hoặc mở rộng thị trường"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Synthesize industry and macro market developments
+- **Target Audience:** Managers, Investors
+- **Operating Manual:** See [skills/ai-market-intelligence/SKILL.md](./skills/ai-market-intelligence/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-market-intelligence to synthesize industry and macro market developments."*
+
 ---
 
 ## License / Giấy phép
