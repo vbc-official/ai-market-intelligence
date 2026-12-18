@@ -1,15 +1,7 @@
 ---
 name: ai-market-intelligence
-description: "Tổng hợp diễn biến thị trường theo ngành: phân tích PESTEL & Porter's Five Forces, theo dõi tín hiệu vĩ mô và ngành, đánh giá động lực tăng trưởng TAM/SAM, phân tích thay đổi pháp lý và hành vi tiêu dùng tại Việt Nam/Đông Nam Á kèm mức độ tin cậy và trích dẫn nguồn."
-metadata:
-  code: "AI-51"
-  title: "AI Market Intelligence"
-  group: "Có thể thu phí"
-  priority: null
-  score: null
-  target_users: "Nhà quản lý, nhà đầu tư"
-  menu_categories: ["New Skills", "Marketing", "Data & Analytics"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Market Intelligence: Tổng hợp diễn biến thị trường theo ngành: phân tích PESTEL & Porter's Five Forces, theo dõi tín hiệu vĩ mô và ngành, đánh giá động lực tăng trưởng TAM/SAM, phân tích thay đổi pháp lý và hành vi tiêu dùng tại Việt Nam/Đông Nam Á kèm mức độ tin cậy và trích dẫn nguồn.
 ---
 
 # AI Market Intelligence - Tổng hợp diễn biến thị trường theo ngành

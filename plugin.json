@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-market-intelligence",
-  "homepage": "https://github.com/vbc-official/ai-market-intelligence",
+  "homepage": "https://github.com/vbc-official",
   "description": "Synthesize industry and macro market developments. Tổng hợp diễn biến thị trường theo ngành. Target: Managers, Investors / Nhà quản lý, nhà đầu tư.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
